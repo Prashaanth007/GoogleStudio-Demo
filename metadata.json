@@ -1,0 +1,6 @@
+{
+  "name": "Coimbatore Tracker",
+  "description": "An elegant dashboard featuring Coimbatore weather, Nifty 50 and global stock indices, and real-time gold and silver metal prices with dark/light modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
